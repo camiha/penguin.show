@@ -5,7 +5,7 @@
         <p class="header-logo">
             <a href="/">penguin<wbr/>.show</a>
         </p>
-        {% if title %}
+        {% if pageId == "article" %}
             <time class="header-time" datetime="{{ date | dateFilter}}">publish: {{ date | dateFilter }}</time>
             <h1 class="header-title">{{ title }}</h1>
         {% endif %}

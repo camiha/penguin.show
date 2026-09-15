@@ -9,6 +9,7 @@ pagination:
   addAllPagesToCollections: true
 permalink: /tags/{{ tag }}/
 ---
+{% set title = "tag: " + tag %}
 {% extends 'src/layouts/base.njk' %}
 
 {% block main %}
