@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "type": "module",
+  "packageManager": "pnpm@12.6.0",
   "scripts": {
     "dev": "eleventy --serve",
     "build": "eleventy"
@@ -12,18 +13,18 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.0",
-    "@biomejs/biome": "^1.8.3",
+    "@11ty/eleventy": "^3.1.8",
+    "@biomejs/biome": "^2.6.9",
     "@types/html-minifier-terser": "^7.0.2",
-    "browserslist": "^4.23.2",
-    "budoux": "^0.6.4",
+    "browserslist": "^4.29.6",
+    "budoux": "^0.10.4",
     "html-minifier-terser": "^7.2.0",
-    "lightningcss": "^1.25.1",
+    "lightningcss": "^1.33.0",
     "markdown-it-image-figures": "^2.1.1",
-    "shiki": "^3.4.2",
-    "stylelint": "^16.18.0",
-    "stylelint-config-recess-order": "^6.0.0",
-    "stylelint-config-standard": "^38.0.0",
-    "stylelint-use-logical": "^2.1.2"
+    "shiki": "^4.6.0",
+    "stylelint": "^18.1.0",
+    "stylelint-config-recess-order": "^7.10.2",
+    "stylelint-config-standard": "^41.1.0",
+    "stylelint-use-logical": "^3.0.0"
   }
 }
