@@ -54,20 +54,8 @@
 @layer base {
 	/* https://github.com/elad2412/the-new-css-reset/issues/66 */
 	*:where(
-			:not(
-					html,
-					iframe,
-					canvas,
-					img,
-					svg,
-					video,
-					div,
-					span,
-					svg *,
-					symbol *,
-					pre
-				)
-		) {
+		:not(html, iframe, canvas, img, svg, video, div, span, svg *, symbol *, pre)
+	) {
 		all: unset;
 		display: revert;
 	}
