@@ -1,8 +1,8 @@
 @layer base, component;
 
 :root {
-	font-size: 100%;
-	line-height: 1.8;
+	font-size: 112.5%;
+	line-height: 1.6;
 
 	/* size */
 	--size-2xs: calc(1rem / 1.95);
@@ -15,16 +15,17 @@
 
 	/* font setting */
 	--font-serif: "Shippori Mincho", serif;
+	--font-sans-serif: "M PLUS 2", sans-serif;
 	--font-monospace: "Space Mono", monospace;
 	--font-code: "Iosevka Web", monospace;
 
 	/* heading */
-	--font-size-h1: calc(1rem * 1.5);
-	--line-height-h1: 1rlh;
+	--font-size-h1: calc(1rem * 2);
+	--line-height-h1: 1.5rlh;
 	--font-size-h2: calc(1rem * 1.3);
-	--line-height-h2: 1rlh;
+	--line-height-h2: 1.3rlh;
 	--font-size-h3: calc(1rem * 1.1);
-	--line-height-h3: 1rlh;
+	--line-height-h3: 1.1rlh;
 
 	/* line setting */
 	--line-xs: calc(1rem / 16);
@@ -71,7 +72,7 @@
 			[header-start] auto
 			[header-end] 2rlh
 			[main-start] 1fr
-			[main-end] 6rlh
+			[main-end] 4rlh
 			[footer-start] auto
 			[footer-end] 1rlh;
 		grid-template-columns: repeat(auto-fill, var(--size-md));
@@ -112,22 +113,18 @@
 
 	p {
 		margin-block-start: 1rlh;
-
-		+ p {
-			margin-block-start: 0;
-			text-indent: 1em;
-		}
+		font-family: var(--font-sans-serif);
 	}
 
 	a {
 		text-decoration-line: underline;
-		text-decoration-thickness: 0.125em;
-		text-underline-offset: 0.125em;
+		text-decoration-thickness: 0.1em;
+		text-underline-offset: 0.1em;
 		cursor: pointer;
 	}
 
 	a:hover {
-		text-decoration-thickness: 0.25em;
+		text-decoration-thickness: 0.2em;
 	}
 
 	ul,
@@ -166,6 +163,10 @@
 		font-size: var(--size-sm);
 	}
 
+	iframe {
+		margin-block: 1rlh;
+	}
+
 	main {
 		grid-row: main;
 		grid-column: 1 / -1;
@@ -192,6 +193,7 @@
 		grid-area: logo;
 		font-family: var(--font-monospace);
 		font-size: 1rem;
+		line-height: inherit;
 		text-underline-offset: 0.125em;
 	}
 
