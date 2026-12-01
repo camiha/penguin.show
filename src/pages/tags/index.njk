@@ -9,11 +9,11 @@ pagination:
   addAllPagesToCollections: true
 permalink: /tags/{{ tag }}/
 ---
-{% set title = "tag: " + tag %}
+{% set title = "タグ: " + tag %}
 {% extends 'src/layouts/base.njk' %}
 
 {% block main %}
-  <h2>tag: {{ tag }}</h2>
+  <h2>タグ: {{ tag }}</h2>
   <ul class="headline-list">
     {% for article in collections[tag] | reverse %}
       {{ c('headline', { article: article }) }}
