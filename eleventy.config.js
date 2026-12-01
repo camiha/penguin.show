@@ -3,38 +3,7 @@ import fs from "node:fs";
 import htmlMinifierTerser from "html-minifier-terser";
 import implicitFigures from "markdown-it-image-figures";
 import { transform } from "lightningcss";
-import { loadDefaultJapaneseParser } from "budoux";
 import { createHighlighter } from "shiki";
-
-const markdownItBudouxParagraphPlugin = (md) => {
-	const budoux = loadDefaultJapaneseParser();
-	const proxy = (tokens, idx, options, env, self) =>
-		self.renderToken(tokens, idx, options);
-	const paragraphStack = [];
-
-	const defaultParagraphOpenRenderer =
-		md.renderer.rules.paragraph_open || proxy;
-	md.renderer.rules.paragraph_open = (tokens, idx, options, env, self) => {
-		paragraphStack.push(true);
-		return `${defaultParagraphOpenRenderer(tokens, idx, options, env, self)}`;
-	};
-
-	const defaultParagraphCloseRenderer =
-		md.renderer.rules.paragraph_close || proxy;
-	md.renderer.rules.paragraph_close = (tokens, idx, options, env, self) => {
-		paragraphStack.pop();
-		return `${defaultParagraphCloseRenderer(tokens, idx, options, env, self)}`;
-	};
-
-	const defaultTextRenderer = md.renderer.rules.text || proxy;
-	md.renderer.rules.text = (tokens, idx, options, env, self) => {
-		if (paragraphStack.length > 0) {
-			return budoux.translateHTMLString(tokens[idx].content);
-		}
-
-		return defaultTextRenderer(tokens, idx, options, env, self);
-	};
-};
 
 export default async function (eleventyConfig) {
 	eleventyConfig.ignores.add("**/_**/*");
@@ -96,7 +65,6 @@ export default async function (eleventyConfig) {
 					}),
 			});
 			mdLib.use(implicitFigures);
-			mdLib.use(markdownItBudouxParagraphPlugin);
 		});
 	});
 
