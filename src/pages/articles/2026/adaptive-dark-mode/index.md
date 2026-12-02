@@ -2,7 +2,7 @@
 layout: article.njk
 title: Adaptive Dark Mode から、ダークモードへの向き合い方を考える
 date: 2026-12-03
-description: none
+description: Adaptive Dark Mode に対する考え・思いとか
 category: "article"
 tags: ["accessibility"]
 ---

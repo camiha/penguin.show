@@ -9,8 +9,16 @@
         {% else %}
             <title>penguin.show</title>
         {% endif %}
-        <meta name="description" content="penguin.show"/>
+        {% set pageDescription = description or site.name %}
+        <meta name="description" content="{{ pageDescription }}"/>
         <meta name="author" content="camiha"/>
+        <meta property="og:site_name" content="{{ site.name }}"/>
+        <meta property="og:type" content="{{ 'article' if pageId == 'article' else 'website' }}"/>
+        <meta property="og:title" content="{{ title or site.name }}"/>
+        <meta property="og:description" content="{{ pageDescription }}"/>
+        <meta property="og:url" content="{{ site.url }}{{ page.url }}"/>
+        <meta property="og:locale" content="ja_JP"/>
+        <meta name="twitter:card" content="summary"/>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&family=Space+Mono:wght@400;700&family=M+PLUS+2:wght@100..900&display=swap" rel="stylesheet">

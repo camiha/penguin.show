@@ -20,6 +20,11 @@ export default async function (eleventyConfig) {
 		fs.writeFileSync("out/css/index.css", code);
 	});
 
+	eleventyConfig.addGlobalData("site", {
+		name: "penguin.show",
+		url: "https://penguin.show",
+	});
+
 	eleventyConfig.addFilter("isoDateFilter", (value) => {
 		const dateObj = new Date(value);
 		const year = dateObj.getFullYear();
