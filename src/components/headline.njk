@@ -1,4 +1,4 @@
 <li class="headline">
-    <time>{{ props.article.data.date | dateFilter }}</time>
+    <time datetime="{{ props.article.data.date | isoDateFilter }}">{{ props.article.data.date | dateFilter }}</time>
     <a href="{{ props.article.url }}">{{ props.article.data.title }}</a>
 </li>
