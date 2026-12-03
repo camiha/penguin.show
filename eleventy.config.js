@@ -2,8 +2,8 @@ import fs from "node:fs";
 
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import htmlMinifierTerser from "html-minifier-terser";
-import implicitFigures from "markdown-it-image-figures";
 import { transform } from "lightningcss";
+import implicitFigures from "markdown-it-image-figures";
 import { createHighlighter } from "shiki";
 
 export default async function (eleventyConfig) {
