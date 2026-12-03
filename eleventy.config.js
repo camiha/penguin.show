@@ -1,5 +1,6 @@
 import fs from "node:fs";
 
+import { HtmlBasePlugin } from "@11ty/eleventy";
 import htmlMinifierTerser from "html-minifier-terser";
 import implicitFigures from "markdown-it-image-figures";
 import { transform } from "lightningcss";
@@ -20,6 +21,8 @@ export default async function (eleventyConfig) {
 		fs.writeFileSync("out/css/index.css", code);
 	});
 
+	eleventyConfig.addPlugin(HtmlBasePlugin);
+
 	eleventyConfig.addGlobalData("site", {
 		name: "penguin.show",
 		url: "https://penguin.show",
@@ -39,6 +42,11 @@ export default async function (eleventyConfig) {
 		const month = String(dateObj.getMonth() + 1).padStart(2, "0");
 		const day = String(dateObj.getDate()).padStart(2, "0");
 		return `${year}/${month}/${day}`;
+	});
+
+	eleventyConfig.addFilter("rfc3339DateFilter", (value) => {
+		const date = new Date(value).toISOString().slice(0, 10);
+		return `${date}T00:00:00+09:00`;
 	});
 
 	eleventyConfig.addCollection("article", (collectionApi) => {
