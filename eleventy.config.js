@@ -21,6 +21,9 @@ export default async function (eleventyConfig) {
 		fs.writeFileSync("out/css/index.css", code);
 	});
 
+	eleventyConfig.addPassthroughCopy("src/pages/favicon.png");
+	eleventyConfig.addPassthroughCopy("src/pages/apple-touch-icon.png");
+
 	eleventyConfig.addPlugin(HtmlBasePlugin);
 
 	eleventyConfig.addGlobalData("site", {
