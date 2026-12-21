@@ -17,7 +17,6 @@
 	--font-serif: "Shippori Mincho", serif;
 	--font-sans-serif: "M PLUS 2", sans-serif;
 	--font-monospace: "Space Mono", monospace;
-	--font-code: "Iosevka Web", monospace;
 
 	/* heading */
 	--font-size-h1: calc(1rem * 2);
@@ -171,7 +170,7 @@
 	pre {
 		padding: var(--size-md) var(--size-xl);
 		margin-block: 1rlh 0;
-		font-family: var(--font-code);
+		font-family: var(--font-monospace);
 		border-radius: calc(1rem / 6); /* TODO: refactor */
 	}
 
