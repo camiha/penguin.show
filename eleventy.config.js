@@ -21,6 +21,7 @@ export default async function (eleventyConfig) {
 
 	eleventyConfig.addPassthroughCopy("src/pages/favicon.png");
 	eleventyConfig.addPassthroughCopy("src/pages/apple-touch-icon.png");
+	eleventyConfig.addPassthroughCopy({ "src/fonts": "fonts" });
 
 	eleventyConfig.addPlugin(HtmlBasePlugin);
 

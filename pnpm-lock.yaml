@@ -184,6 +184,9 @@ importers:
       markdown-it-image-figures:
         specifier: ^2.1.1
         version: 2.1.1(markdown-it@14.3.3)
+      opentype.js:
+        specifier: ^2.0.2
+        version: 2.0.2
       stylelint:
         specifier: ^18.1.0
         version: 18.1.0
@@ -810,6 +813,10 @@ packages:
   on-finished@2.4.2:
     resolution: {integrity: sha512-ATWUv387i+nLD49EiDoOft5scf32Vsdz3ktrQJG9bi7jRFmaXTssvyvj1EmeKVVgvesbqUtvQQvaS2TpTukAZQ==}
     engines: {node: '>= 0.8'}
+
+  opentype.js@2.0.2:
+    resolution: {integrity: sha512-LliKRkSHBh8+muxnIv+d+C09WDH8KOJWttdsbRDpekgfSet0KkhbVVFPci+W8D+ijV52VhPvTipL+6FuYL0F+w==}
+    hasBin: true
 
   param-case@3.0.4:
     resolution: {integrity: sha512-RXlj7zCYokReqWpOPH9oYivUzLYZ5vAPIfEmCTNViosC78F8F0H9y7T7gG2M39ymgutxF5gcFEsyZQSph9Bp3A==}
@@ -1588,6 +1595,8 @@ snapshots:
   on-finished@2.4.2:
     dependencies:
       ee-first: 1.1.1
+
+  opentype.js@2.0.2: {}
 
   param-case@3.0.4:
     dependencies:

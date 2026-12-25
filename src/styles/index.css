@@ -1,12 +1,19 @@
 @layer base, component;
 
+@font-face {
+	font-family: "Zen Kaku Gothic New Yakumono";
+	src: url("/fonts/zen-kaku-gothic-new-yakumono.otf") format("opentype");
+	font-display: swap;
+}
+
 :root {
 	scrollbar-gutter: stable;
 	font-size: 112.5%;
 
-	/* match Source Sans 3 stroke to Zen Kaku Gothic New 400 */
-	font-weight: 360;
+	/* match Nunito Sans stroke to Zen Kaku Gothic New 400 */
+	font-weight: 326;
 	line-height: 1.68;
+	text-spacing-trim: trim-start;
 
 	/* size */
 	--size-18: 1rem;
@@ -14,7 +21,9 @@
 
 	/* font setting */
 	--font-serif: "Shippori Mincho", serif;
-	--font-sans-serif: "Source Sans 3", "Zen Kaku Gothic New", sans-serif;
+	--font-sans-serif:
+		"Nunito Sans", "Zen Kaku Gothic New Yakumono", "Zen Kaku Gothic New",
+		sans-serif;
 	--font-monospace: "Space Mono", monospace;
 
 	/* font size */
