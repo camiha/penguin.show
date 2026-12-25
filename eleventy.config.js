@@ -38,11 +38,8 @@ export default async function (eleventyConfig) {
 	});
 
 	eleventyConfig.addFilter("dateFilter", (value) => {
-		const dateObj = new Date(value);
-		const year = dateObj.getFullYear();
-		const month = String(dateObj.getMonth() + 1).padStart(2, "0");
-		const day = String(dateObj.getDate()).padStart(2, "0");
-		return `${year}/${month}/${day}`;
+		const date = new Date(value);
+		return `${date.getFullYear()}年${date.getMonth() + 1}月${date.getDate()}日`;
 	});
 
 	eleventyConfig.addFilter("rfc3339DateFilter", (value) => {
