@@ -2,10 +2,10 @@
 {% extends 'src/layouts/base.njk' %}
 
 {% block main %}
-    {{ content | safe }}
+    <article>{{ content | safe }}</article>
     {%- if tags and tags.length -%}
         <h2>タグ</h2>
-        <ul class="tag-list">
+        <ul>
             {%- for tag in tags -%}
                 <li>
                     <a href="/tags/{{ tag }}/">{{ tag }}</a>

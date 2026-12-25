@@ -3,7 +3,7 @@
 
 {% block main %}
     <h2>投稿</h2>
-    <ul class="headline-list">
+    <ul>
         {%- for article in collections.article -%}
             {{ c('headline', { article: article }) }}
         {%- endfor -%}

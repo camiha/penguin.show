@@ -1,13 +1,13 @@
 <header>
     {% if pageId == "root" %}
-        <h1 class="header-logo">penguin<wbr/>.show</h1>
+        <h1>penguin<wbr/>.show</h1>
     {% else %}
-        <p class="header-logo">
+        <p>
             <a href="/">penguin<wbr/>.show</a>
         </p>
         {% if pageId == "article" %}
-            <time class="header-time" datetime="{{ date | isoDateFilter }}">publish: {{ date | dateFilter }}</time>
-            <h1 class="header-title">{{ title }}</h1>
+            <time datetime="{{ date | isoDateFilter }}">publish: {{ date | dateFilter }}</time>
+            <h1>{{ title }}</h1>
         {% endif %}
     {% endif %}
 </header>

@@ -14,7 +14,7 @@ permalink: /tags/{{ tag }}/
 
 {% block main %}
   <h2>タグ: {{ tag }}</h2>
-  <ul class="headline-list">
+  <ul>
     {% for article in collections[tag] | reverse %}
       {{ c('headline', { article: article }) }}
     {% endfor %}
