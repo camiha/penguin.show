@@ -14,7 +14,6 @@ export default async function (eleventyConfig) {
 		const { code } = transform({
 			code: fs.readFileSync("src/styles/index.css"),
 			minify: true,
-			sourceMap: true,
 		});
 		fs.mkdirSync("out/css", { recursive: true });
 		fs.writeFileSync("out/css/index.css", code);
