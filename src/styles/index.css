@@ -9,8 +9,8 @@
 	line-height: 1.6;
 
 	/* size */
-	--size-md: 1rem;
-	--size-xl: calc(1rem * 1.5625);
+	--size-18: 1rem;
+	--size-28: calc(28rem / 18);
 
 	/* font setting */
 	--font-serif: "Shippori Mincho", serif;
@@ -18,17 +18,16 @@
 	--font-monospace: "Space Mono", monospace;
 
 	/* font size */
-	--font-scale: 1.125;
-	--font-size-sm: calc(1rem / var(--font-scale));
-	--font-size-md: 1rem;
-	--font-size-h3: calc(1rem * var(--font-scale));
-	--font-size-h2: calc(1rem * pow(var(--font-scale), 2));
-	--font-size-h1: calc(1rem * pow(var(--font-scale), 6));
+	--font-size-16: calc(16rem / 18);
+	--font-size-18: 1rem;
+	--font-size-20: calc(20rem / 18);
+	--font-size-23: calc(23rem / 18);
+	--font-size-36: calc(36rem / 18);
 	--line-height-h1: 1.2;
 
 	/* line setting */
-	--line-xs: calc(1rem / 16);
-	--line-lg: calc(1rem / 4);
+	--line-1: calc(1rem / 18);
+	--line-5: calc(5rem / 18);
 
 	/* content sizing */
 	--max-contents-width: 40em;
@@ -60,8 +59,8 @@
 	}
 
 	:focus-visible {
-		outline: var(--line-lg) solid var(--color-accent);
-		outline-offset: var(--line-lg);
+		outline: var(--line-5) solid var(--color-accent);
+		outline-offset: var(--line-5);
 	}
 
 	body {
@@ -72,10 +71,10 @@
 			[main-end] 4rlh
 			[footer-start] auto
 			[footer-end] 1rlh;
-		grid-template-columns: repeat(auto-fill, var(--size-md));
+		grid-template-columns: repeat(auto-fill, var(--size-18));
 		max-inline-size: var(--max-contents-width);
 		padding-inline: 1rem;
-		margin-block: var(--size-xl);
+		margin-block: var(--size-28);
 		margin-inline: auto;
 		font-family: var(--font-serif);
 		color: var(--color-text);
@@ -86,13 +85,13 @@
 @layer component {
 	h1 {
 		margin-block: 3rlh 1rlh;
-		font-size: var(--font-size-h1);
+		font-size: var(--font-size-36);
 		line-height: var(--line-height-h1);
 	}
 
 	h2 {
 		margin-block: 2rlh 1rlh;
-		font-size: var(--font-size-h2);
+		font-size: var(--font-size-23);
 	}
 
 	p {
@@ -117,7 +116,7 @@
 
 	time {
 		font-family: var(--font-sans-serif);
-		font-size: var(--font-size-sm);
+		font-size: var(--font-size-16);
 	}
 
 	header {
@@ -135,14 +134,14 @@
 		> time {
 			grid-area: time;
 			align-self: center;
-			margin-inline-start: var(--size-md);
+			margin-inline-start: var(--size-18);
 		}
 
 		> :first-child {
 			grid-area: logo;
 			margin-block: 0;
 			font-family: var(--font-monospace);
-			font-size: var(--font-size-md);
+			font-size: var(--font-size-18);
 			line-height: inherit;
 		}
 	}
@@ -154,15 +153,15 @@
 
 		ul {
 			display: flex;
-			column-gap: var(--size-md);
+			column-gap: var(--size-18);
 			margin-block-start: 1rlh;
-			font-size: var(--font-size-sm);
+			font-size: var(--font-size-16);
 		}
 
 		small {
-			margin-block-start: var(--size-md);
+			margin-block-start: var(--size-18);
 			font-family: var(--font-monospace);
-			font-size: var(--font-size-sm);
+			font-size: var(--font-size-16);
 		}
 	}
 
@@ -180,12 +179,12 @@
 		}
 
 		h3 {
-			font-size: var(--font-size-h3);
+			font-size: var(--font-size-20);
 		}
 
 		ul,
 		ol {
-			padding-inline-start: var(--size-xl);
+			padding-inline-start: var(--size-28);
 			margin-block-start: 1rlh;
 			font-family: var(--font-sans-serif);
 		}
@@ -211,7 +210,7 @@
 
 		hr {
 			margin-block: 2rlh;
-			border-block-start: var(--line-xs) solid var(--color-border);
+			border-block-start: var(--line-1) solid var(--color-border);
 		}
 
 		img {
@@ -219,7 +218,7 @@
 		}
 
 		pre {
-			padding: var(--size-md) var(--size-xl);
+			padding: var(--size-18) var(--size-28);
 			margin-block: 1rlh 0;
 			font-family: var(--font-monospace);
 			border-radius: calc(1rem / 6); /* TODO: refactor */
@@ -234,7 +233,7 @@
 	main > ul:has(> li > time) {
 		display: flex;
 		flex-direction: column;
-		gap: var(--size-md);
+		gap: var(--size-18);
 
 		> li {
 			display: flex;
