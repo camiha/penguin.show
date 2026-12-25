@@ -6,7 +6,6 @@
 	line-height: 1.6;
 
 	/* size */
-	--size-sm: calc(1rem / 1.25);
 	--size-md: 1rem;
 	--size-xl: calc(1rem * 1.5625);
 
@@ -15,13 +14,14 @@
 	--font-sans-serif: "Source Sans 3", "Zen Kaku Gothic New", sans-serif;
 	--font-monospace: "Space Mono", monospace;
 
-	/* heading */
-	--font-size-h1: calc(1rem * 2);
-	--line-height-h1: 1.5rlh;
-	--font-size-h2: calc(1rem * 1.3);
-	--line-height-h2: 1.3rlh;
-	--font-size-h3: calc(1rem * 1.1);
-	--line-height-h3: 1.1rlh;
+	/* font size */
+	--font-scale: 1.125;
+	--font-size-sm: calc(1rem / var(--font-scale));
+	--font-size-md: 1rem;
+	--font-size-h3: calc(1rem * var(--font-scale));
+	--font-size-h2: calc(1rem * pow(var(--font-scale), 2));
+	--font-size-h1: calc(1rem * pow(var(--font-scale), 6));
+	--line-height-h1: 1.2;
 
 	/* line setting */
 	--line-xs: calc(1rem / 16);
@@ -90,7 +90,6 @@
 	h2 {
 		margin-block: 2rlh 1rlh;
 		font-size: var(--font-size-h2);
-		line-height: var(--line-height-h2);
 	}
 
 	p {
@@ -115,7 +114,7 @@
 
 	time {
 		font-family: var(--font-sans-serif);
-		font-size: var(--size-sm);
+		font-size: var(--font-size-sm);
 	}
 
 	header {
@@ -140,7 +139,7 @@
 			grid-area: logo;
 			margin-block: 0;
 			font-family: var(--font-monospace);
-			font-size: 1rem;
+			font-size: var(--font-size-md);
 			line-height: inherit;
 		}
 	}
@@ -154,13 +153,13 @@
 			display: flex;
 			column-gap: var(--size-md);
 			margin-block-start: 1rlh;
-			font-size: var(--size-sm);
+			font-size: var(--font-size-sm);
 		}
 
 		small {
 			margin-block-start: var(--size-md);
 			font-family: var(--font-monospace);
-			font-size: var(--size-sm);
+			font-size: var(--font-size-sm);
 		}
 	}
 
@@ -179,7 +178,6 @@
 
 		h3 {
 			font-size: var(--font-size-h3);
-			line-height: var(--line-height-h3);
 		}
 
 		ul,
