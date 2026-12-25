@@ -1,6 +1,7 @@
 @layer base, component;
 
 :root {
+	scrollbar-gutter: stable;
 	font-size: 112.5%;
 	line-height: 1.6;
 
