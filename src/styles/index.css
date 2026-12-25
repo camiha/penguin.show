@@ -78,6 +78,7 @@
 		margin-inline: auto;
 		font-family: var(--font-serif);
 		color: var(--color-text);
+		text-autospace: normal;
 		background-color: var(--color-bg);
 	}
 }
