@@ -6,13 +6,9 @@
 	line-height: 1.6;
 
 	/* size */
-	--size-2xs: calc(1rem / 1.95);
-	--size-xs: calc(1rem / 1.5625);
 	--size-sm: calc(1rem / 1.25);
 	--size-md: 1rem;
-	--size-lg: calc(1rem * 1.25);
 	--size-xl: calc(1rem * 1.5625);
-	--size-2xl: calc(1rem * 1.95);
 
 	/* font setting */
 	--font-serif: "Shippori Mincho", serif;
@@ -29,8 +25,6 @@
 
 	/* line setting */
 	--line-xs: calc(1rem / 16);
-	--line-sm: calc(1rem / 12);
-	--line-md: calc(1rem / 8);
 	--line-lg: calc(1rem / 4);
 
 	/* content sizing */
@@ -123,10 +117,6 @@
 	time {
 		font-family: var(--font-monospace);
 		font-size: 0.8235rem;
-	}
-
-	small {
-		font-size: var(--size-sm);
 	}
 
 	header {
