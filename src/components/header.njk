@@ -6,7 +6,7 @@
             <a href="/">penguin<wbr/>.show</a>
         </p>
         {% if pageId == "article" %}
-            <time datetime="{{ date | isoDateFilter }}">publish: {{ date | dateFilter }}</time>
+            <time datetime="{{ date | isoDateFilter }}">{{ date | dateFilter }}</time>
             <h1>{{ title }}</h1>
         {% endif %}
     {% endif %}
