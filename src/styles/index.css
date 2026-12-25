@@ -3,6 +3,9 @@
 :root {
 	scrollbar-gutter: stable;
 	font-size: 112.5%;
+
+	/* match Source Sans 3 stroke to Zen Kaku Gothic New 400 */
+	font-weight: 360;
 	line-height: 1.6;
 
 	/* size */
