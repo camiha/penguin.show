@@ -20,7 +20,6 @@
     "html-minifier-terser": "^7.2.0",
     "lightningcss": "^1.33.0",
     "markdown-it-image-figures": "^2.1.1",
-    "shiki": "^4.6.0",
     "stylelint": "^18.1.0",
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-standard": "^41.1.0",

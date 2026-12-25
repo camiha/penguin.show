@@ -4,7 +4,6 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 import htmlMinifierTerser from "html-minifier-terser";
 import { transform } from "lightningcss";
 import implicitFigures from "markdown-it-image-figures";
-import { createHighlighter } from "shiki";
 
 export default async function (eleventyConfig) {
 	eleventyConfig.ignores.add("**/_**/*");
@@ -69,28 +68,7 @@ export default async function (eleventyConfig) {
 		return content;
 	});
 
-	// ref: https://www.hoeser.dev/blog/2023-02-07-eleventy-shiki-simple/
-	eleventyConfig.amendLibrary("md", () => {});
-	eleventyConfig.on("eleventy.before", async () => {
-		// TODO: cache
-		const highlighter = await createHighlighter({
-			themes: ["one-dark-pro"],
-			langs: ["js", "ts", "css"],
-		});
-		eleventyConfig.amendLibrary("md", (mdLib) => {
-			mdLib.set({
-				highlight: (code, lang) =>
-					highlighter.codeToHtml(code, {
-						themes: {
-							light: "one-dark-pro",
-							dark: "one-dark-pro",
-						},
-						lang,
-					}),
-			});
-			mdLib.use(implicitFigures);
-		});
-	});
+	eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(implicitFigures));
 
 	return {
 		templateFormats: ["md", "njk", "css"],
