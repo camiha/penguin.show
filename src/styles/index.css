@@ -17,6 +17,7 @@
 
 	/* size */
 	--size-18: 1rem;
+	--size-23: calc(23rem / 18);
 	--size-28: calc(28rem / 18);
 
 	/* font setting */
@@ -252,7 +253,7 @@
 
 		display: flex;
 		flex-direction: column;
-		gap: var(--size-18);
+		gap: var(--size-23);
 
 		> li {
 			display: flex;
