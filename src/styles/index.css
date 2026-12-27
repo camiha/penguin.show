@@ -114,13 +114,13 @@
 
 	a {
 		text-decoration-line: underline;
-		text-decoration-thickness: 0.08em;
-		text-underline-offset: 0.1em;
+		text-decoration-thickness: var(--underline-thickness, 0.06em);
+		text-underline-offset: var(--underline-offset, 0.125em);
 		cursor: pointer;
 	}
 
 	a:hover {
-		text-decoration-thickness: 0.14em;
+		text-decoration-thickness: var(--underline-thickness-hover, 0.11em);
 	}
 
 	li {
@@ -151,6 +151,10 @@
 		}
 
 		> :first-child {
+			--underline-thickness: 0.08em;
+			--underline-thickness-hover: 0.14em;
+			--underline-offset: 0.1em;
+
 			grid-area: logo;
 			margin-block: 0;
 			font-family: var(--font-monospace);
@@ -244,6 +248,8 @@
 
 	/* headline list */
 	main > ul:has(> li > time) {
+		--underline-offset: 0.325em;
+
 		display: flex;
 		flex-direction: column;
 		gap: var(--size-18);
