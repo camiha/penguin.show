@@ -98,6 +98,8 @@
 		margin-block: 3rlh 1rlh;
 		font-size: var(--font-size-36);
 		line-height: var(--line-height-h1);
+		word-break: auto-phrase;
+		text-wrap: balance;
 	}
 
 	h2 {
