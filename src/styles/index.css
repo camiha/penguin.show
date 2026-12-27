@@ -95,7 +95,7 @@
 
 @layer component {
 	h1 {
-		margin-block: 3rlh 1rlh;
+		margin-block: 4rlh 2rlh;
 		font-size: var(--font-size-36);
 		line-height: var(--line-height-h1);
 		word-break: auto-phrase;
